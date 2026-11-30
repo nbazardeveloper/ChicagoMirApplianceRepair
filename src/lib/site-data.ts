@@ -616,8 +616,8 @@ export const projects: Project[] = [
     brands: [],
     service_area: null,
     image_urls: [
-      "/images/projects/wine-cooler-repair-1.webp",
       "/images/projects/wine-cooler-repair-2.webp",
+      "/images/projects/wine-cooler-repair-1.webp",
     ],
     completed_on: null,
     is_published: true,
