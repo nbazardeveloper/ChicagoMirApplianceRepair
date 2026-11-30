@@ -632,6 +632,7 @@ export const projects: Project[] = [
     brands: [],
     service_area: null,
     image_urls: [
+      "/images/projects/viking-range-wall-oven-repair-3.webp",
       "/images/projects/oven-control-board-igniter-repair-1.webp",
       "/images/projects/oven-control-board-igniter-repair-2.webp",
       "/images/projects/oven-control-board-igniter-repair-3.webp",
@@ -651,11 +652,11 @@ export const projects: Project[] = [
     brands: [],
     service_area: null,
     image_urls: [
-      "/images/projects/gas-range-induction-cooktop-repair-1.webp",
-      "/images/projects/gas-range-induction-cooktop-repair-2.webp",
-      "/images/projects/gas-range-induction-cooktop-repair-3.webp",
       "/images/projects/gas-range-induction-cooktop-repair-4.webp",
+      "/images/projects/gas-range-induction-cooktop-repair-3.webp",
       "/images/projects/gas-range-induction-cooktop-repair-5.webp",
+      "/images/projects/gas-range-induction-cooktop-repair-2.webp",
+      "/images/projects/gas-range-induction-cooktop-repair-1.webp",
     ],
     completed_on: null,
     is_published: true,
