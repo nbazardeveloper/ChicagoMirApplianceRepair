@@ -158,7 +158,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           url: absUrl("/"),
           logo: absUrl("/images/logo-mir.webp"),
           telephone: "+1-872-291-4888",
-          email: "info@subzerovikingchicago.com",
+          email: "subzerovikingchicago@gmail.com",
           address: LOCAL_BUSINESS_ADDRESS,
           openingHoursSpecification: LOCAL_BUSINESS_HOURS,
           areaServed: [

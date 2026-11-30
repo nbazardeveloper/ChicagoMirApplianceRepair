@@ -53,7 +53,7 @@ export const Route = createFileRoute("/contact")({
           "@id": ORG_ID,
           name: "MIR Appliance Repair",
           telephone: "+1-872-291-4888",
-          email: "info@subzerovikingchicago.com",
+          email: "subzerovikingchicago@gmail.com",
           url: absUrl("/"),
           priceRange: "$$",
           address: LOCAL_BUSINESS_ADDRESS,

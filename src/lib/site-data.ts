@@ -36,7 +36,7 @@ export const GOOGLE_PROFILE_URL = "";
 export const siteSettings: SiteSettings = {
   business_name: "MIR Appliance Repair",
   phone: "+1 (872) 291-4888",
-  email: "info@subzerovikingchicago.com",
+  email: "subzerovikingchicago@gmail.com",
   address: null,
   hours: "Mon–Sat: 8:00 AM – 7:00 PM",
   diagnostic_fee: "$95, waived when the repair is completed",

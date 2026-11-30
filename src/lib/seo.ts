@@ -4,7 +4,7 @@
 // (DB-driven) content such as individual service pages.
 
 const SITE_NAME = "MIR Appliance Repair";
-const SITE_URL = "https://subzerovikingchicago.com";
+const SITE_URL = "https://mirappliance.com";
 
 /**
  * Turns a site-relative path into an absolute URL. Canonical links and
