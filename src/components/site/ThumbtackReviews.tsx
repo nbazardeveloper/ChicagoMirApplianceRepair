@@ -41,7 +41,7 @@ export function ThumbtackReviews() {
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {thumbtackReviews.map((r) => (
             <figure
-              key={r.name + r.date}
+              key={r.name}
               className="flex flex-col rounded-lg border border-border bg-background p-5"
             >
               <Stars />
@@ -49,8 +49,8 @@ export function ThumbtackReviews() {
                 “{r.text}”
               </blockquote>
               <figcaption className="mt-4 border-t border-border pt-3 text-xs text-muted-foreground">
-                <span className="font-semibold text-foreground">{r.name}</span> · {r.date} · Hired
-                on Thumbtack
+                <span className="font-semibold text-foreground">{r.name}</span> · Hired on
+                Thumbtack
                 <span className="mt-1 block">{r.details}</span>
               </figcaption>
             </figure>
