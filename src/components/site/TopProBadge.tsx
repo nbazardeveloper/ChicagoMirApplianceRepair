@@ -1,5 +1,11 @@
+import { Star } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { THUMBTACK_TOP_PRO_YEARS, THUMBTACK_URL } from "@/lib/site-data";
+import {
+  THUMBTACK_RATING,
+  THUMBTACK_REVIEW_COUNT,
+  THUMBTACK_TOP_PRO_YEARS,
+  THUMBTACK_URL,
+} from "@/lib/site-data";
 
 const BUMPS = 14;
 const bumpPoints = Array.from({ length: BUMPS }, (_, i) => {
@@ -69,7 +75,9 @@ export function TopProBadge({ className, variant = "light", compact = false }: P
               dark ? "text-white/70" : "text-muted-foreground",
             )}
           >
-            {years.join(" & ")}
+            {years.join(" & ")} · {THUMBTACK_RATING.toFixed(1)}
+            <Star className="mx-0.5 inline h-3 w-3 -translate-y-px fill-[#f6b72c] text-[#f6b72c]" aria-hidden />
+            · {THUMBTACK_REVIEW_COUNT} reviews
           </span>
         </span>
       </a>
@@ -87,7 +95,22 @@ export function TopProBadge({ className, variant = "light", compact = false }: P
         className,
       )}
     >
-      <p className={cn("text-sm font-semibold leading-tight", dark && "text-white")}>
+      <p
+        className={cn(
+          "flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold leading-tight",
+          dark && "text-white",
+        )}
+      >
+        <span role="img" aria-label="5 out of 5 stars" className="inline-flex">
+          {Array.from({ length: 5 }, (_, i) => (
+            <Star key={i} className="h-4 w-4 fill-[#f6b72c] text-[#f6b72c]" aria-hidden />
+          ))}
+        </span>
+        <span>
+          {THUMBTACK_RATING.toFixed(1)} · {THUMBTACK_REVIEW_COUNT} reviews on Thumbtack
+        </span>
+      </p>
+      <p className={cn("mt-3 text-sm font-semibold leading-tight", dark && "text-white")}>
         Top Pro status
       </p>
       <p
@@ -105,6 +128,14 @@ export function TopProBadge({ className, variant = "light", compact = false }: P
           </div>
         ))}
       </div>
+      <p
+        className={cn(
+          "mt-3 text-xs font-medium underline underline-offset-4",
+          dark ? "text-white" : "text-accent",
+        )}
+      >
+        View our Thumbtack profile →
+      </p>
     </a>
   );
 }

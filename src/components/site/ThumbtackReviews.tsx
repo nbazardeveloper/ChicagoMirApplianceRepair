@@ -11,7 +11,7 @@ function Stars({ className }: { className?: string }) {
   return (
     <span className={className} role="img" aria-label="5 out of 5 stars">
       {Array.from({ length: 5 }, (_, i) => (
-        <Star key={i} className="inline h-4 w-4 fill-accent text-accent" aria-hidden />
+        <Star key={i} className="inline h-4 w-4 fill-[#f6b72c] text-[#f6b72c]" aria-hidden />
       ))}
     </span>
   );
