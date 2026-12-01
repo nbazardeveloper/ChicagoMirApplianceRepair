@@ -24,6 +24,7 @@ import {
 } from "@/components/ui/accordion";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { GuaranteeBadge } from "@/components/site/GuaranteeBadge";
+import { TopProBadge } from "@/components/site/TopProBadge";
 import { getSiteSettings } from "@/lib/site.functions";
 import { absUrl, twitterMeta } from "@/lib/seo";
 import {
@@ -297,6 +298,8 @@ function OvenRepairLanding() {
               Oven not heating or temperature off? Upfront pricing, OEM parts and a technician who
               explains the real problem.
             </p>
+
+            <TopProBadge variant="dark" compact className="mt-6" />
 
             <div className="mt-6 flex flex-wrap gap-3">
               <div className="inline-flex items-center gap-3 rounded-lg border border-white/20 bg-black/40 px-4 py-3 backdrop-blur-sm">

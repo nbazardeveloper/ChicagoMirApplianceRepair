@@ -11,6 +11,8 @@ import { Phone, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { GuaranteeBadge } from "@/components/site/GuaranteeBadge";
+import { TopProBadge } from "@/components/site/TopProBadge";
+import { ThumbtackReviews } from "@/components/site/ThumbtackReviews";
 import { SpecialistBrandsBand } from "@/components/site/SpecialistBrandsBand";
 import { BrandsMarquee } from "@/components/site/BrandsMarquee";
 import { FinalCta } from "@/components/site/FinalCta";
@@ -236,8 +238,11 @@ function Home() {
               $95 diagnostic fee —{" "}
               <span className="font-medium">waived when the repair is completed</span>.
             </p>
-            <div className="mt-6 hidden sm:block">
-              <GuaranteeBadge variant="dark" className="w-fit" />
+            <div className="mt-6 flex flex-wrap items-start gap-3">
+              <TopProBadge variant="dark" />
+              <div className="hidden sm:block">
+                <GuaranteeBadge variant="dark" className="w-fit" />
+              </div>
             </div>
           </div>
         </div>
@@ -475,6 +480,8 @@ function Home() {
           ) : null}
         </div>
       </section>
+
+      <ThumbtackReviews />
 
       {/* FAQ PREVIEW — same diagonal two-tone treatment as "Why choose us",
           mirrored so the photo panel sits on the right. Same will-change-transform

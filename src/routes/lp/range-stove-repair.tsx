@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/accordion";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { GuaranteeBadge } from "@/components/site/GuaranteeBadge";
+import { TopProBadge } from "@/components/site/TopProBadge";
 import { getSiteSettings } from "@/lib/site.functions";
 import { absUrl, twitterMeta } from "@/lib/seo";
 import {
@@ -222,6 +223,8 @@ function RangeStoveRepairLanding() {
               igniters, elements and the range oven. Upfront pricing, OEM parts, and a technician
               who explains the actual problem — not just a bill.
             </p>
+
+            <TopProBadge variant="dark" compact className="mt-6" />
 
             <div className="mt-6 flex flex-wrap gap-3">
               <div className="inline-flex items-center gap-3 rounded-lg border border-accent/30 bg-accent/5 px-4 py-3">

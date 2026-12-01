@@ -692,3 +692,41 @@ export const blogPosts: BlogPostRow[] = BLOG_POSTS.map((p) => ({
   published_at: p.publishedAt,
   created_at: p.publishedAt,
 }));
+
+// ---- Thumbtack profile (https://www.thumbtack.com/…/mir-appliance-repair) ----
+export const THUMBTACK_URL =
+  "https://www.thumbtack.com/il/lake-forest/appliance-repair/mir-appliance-repair/service/420652155105509401";
+export const THUMBTACK_RATING = 5.0;
+export const THUMBTACK_REVIEW_COUNT = 24;
+// Years the business held Top Pro status on Thumbtack (newest first).
+export const THUMBTACK_TOP_PRO_YEARS = [2022, 2021];
+
+export type ThumbtackReview = {
+  name: string;
+  date: string;
+  text: string;
+  details: string;
+};
+
+// Customer reviews copied from the Thumbtack profile. Two reviews that mention
+// the previous business name were left out on purpose.
+export const thumbtackReviews: ThumbtackReview[] = [
+  {
+    name: "Carolyn P.",
+    date: "Sep 21, 2021",
+    text: "Ben was veryy courteous and professional and knows what he is doing with my Viking Ref that was always leaking. Fixed the problem and gave me a 1 Year warranty on the repairs. Very happy with his work and will now be my go to for any of my appliance repairs.",
+    details: "Refrigerator • Viking • Residential",
+  },
+  {
+    name: "Mireille M.",
+    date: "Dec 3, 2021",
+    text: "Immediate response before office hours. Kind and patient. Suggested we check circuit breaker and diagnosed and solved issue with malfunctioning Subzero fridge on the phone. Best repair service I’ve ever had!!!!",
+    details: "Refrigerator • Residential",
+  },
+  {
+    name: "Jaime S.",
+    date: "Aug 2, 2021",
+    text: "Ben responded within 5 minutes and was at my house in less than 2 hours. He was able to quickly figure out what was wrong with my refrigerator/freezer and repaired it on the spot. Fair price and very professional! I highly recommend this company.",
+    details: "Refrigerator • Viking • Residential",
+  },
+];

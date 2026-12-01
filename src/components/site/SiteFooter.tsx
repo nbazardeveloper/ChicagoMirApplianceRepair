@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { GoogleIcon, YelpIcon } from "@/components/site/BrandIcons";
 import { VenmoIcon, ZelleIcon } from "@/components/site/icons/PaymentIcons";
+import { TopProBadge } from "@/components/site/TopProBadge";
 import { getSiteSettings } from "@/lib/site.functions";
 
 const AREAS = [
@@ -221,6 +222,13 @@ export function SiteFooter() {
               ) : null}
             </span>
           ))}
+        </div>
+      </div>
+
+      {/* Thumbtack Top Pro badge — shown site-wide. */}
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-7xl justify-center px-4 py-5 md:px-8">
+          <TopProBadge variant="dark" compact />
         </div>
       </div>
 
