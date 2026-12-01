@@ -2,7 +2,6 @@ import { Star } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
   THUMBTACK_RATING,
-  THUMBTACK_REVIEW_COUNT,
   THUMBTACK_TOP_PRO_YEARS,
   THUMBTACK_URL,
 } from "@/lib/site-data";
@@ -77,7 +76,6 @@ export function TopProBadge({ className, variant = "light", compact = false }: P
           >
             {years.join(" & ")} · {THUMBTACK_RATING.toFixed(1)}
             <Star className="mx-0.5 inline h-3 w-3 -translate-y-px fill-[#f6b72c] text-[#f6b72c]" aria-hidden />
-            · {THUMBTACK_REVIEW_COUNT} reviews
           </span>
         </span>
       </a>
@@ -107,7 +105,7 @@ export function TopProBadge({ className, variant = "light", compact = false }: P
           ))}
         </span>
         <span>
-          {THUMBTACK_RATING.toFixed(1)} · {THUMBTACK_REVIEW_COUNT} reviews on Thumbtack
+          {THUMBTACK_RATING.toFixed(1)} rating on Thumbtack
         </span>
       </p>
       <p className={cn("mt-3 text-sm font-semibold leading-tight", dark && "text-white")}>

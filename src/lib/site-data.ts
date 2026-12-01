@@ -697,7 +697,6 @@ export const blogPosts: BlogPostRow[] = BLOG_POSTS.map((p) => ({
 export const THUMBTACK_URL =
   "https://www.thumbtack.com/il/lake-forest/appliance-repair/mir-appliance-repair/service/420652155105509401";
 export const THUMBTACK_RATING = 5.0;
-export const THUMBTACK_REVIEW_COUNT = 24;
 // Years the business held Top Pro status on Thumbtack (newest first).
 export const THUMBTACK_TOP_PRO_YEARS = [2022, 2021];
 

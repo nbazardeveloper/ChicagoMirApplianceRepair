@@ -2,7 +2,6 @@ import { Star } from "lucide-react";
 import { TopProBadge } from "@/components/site/TopProBadge";
 import {
   THUMBTACK_RATING,
-  THUMBTACK_REVIEW_COUNT,
   THUMBTACK_URL,
   thumbtackReviews,
 } from "@/lib/site-data";
@@ -29,10 +28,7 @@ export function ThumbtackReviews() {
             </h2>
             <p className="mt-2 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
               <Stars />
-              <span>
-                Exceptional {THUMBTACK_RATING.toFixed(1)} · {THUMBTACK_REVIEW_COUNT} reviews on
-                Thumbtack
-              </span>
+              <span>Exceptional {THUMBTACK_RATING.toFixed(1)} on Thumbtack</span>
             </p>
           </div>
           <TopProBadge compact />
@@ -63,7 +59,7 @@ export function ThumbtackReviews() {
           rel="noreferrer noopener"
           className="mt-6 inline-block text-sm font-medium text-accent underline-offset-4 hover:underline"
         >
-          Read all {THUMBTACK_REVIEW_COUNT} reviews on Thumbtack →
+          Read all reviews on Thumbtack →
         </a>
       </div>
     </section>
