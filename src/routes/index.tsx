@@ -148,7 +148,7 @@ export const Route = createFileRoute("/")({
             "@id": ORG_ID,
             name: "MIR Appliance Repair",
             telephone: "+1-872-291-4888",
-            email: "subzerovikingchicago@gmail.com",
+            email: "mirappliance@gmail.com",
             url: absUrl("/"),
             image: "https://mirappliance.com/images/hero.webp",
             priceRange: "$$",
