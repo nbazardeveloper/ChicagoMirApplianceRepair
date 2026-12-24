@@ -38,7 +38,7 @@ export const siteSettings: SiteSettings = {
   phone: "+1 (872) 291-4888",
   email: "mirappliance@gmail.com",
   address: null,
-  hours: "Mon–Sat: 8:00 AM – 7:00 PM",
+  hours: "Daily: 8:00 AM – Midnight",
   diagnostic_fee: "$95, waived when the repair is completed",
   social_links: {},
   review_count: null,
