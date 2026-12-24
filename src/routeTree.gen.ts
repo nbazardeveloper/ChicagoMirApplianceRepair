@@ -30,6 +30,7 @@ import { Route as LpRangeStoveRepairRouteImport } from './routes/lp/range-stove-
 import { Route as LpOvenRepairRouteImport } from './routes/lp/oven-repair'
 import { Route as LpIceMakerRepairRouteImport } from './routes/lp/ice-maker-repair'
 import { Route as LpGarbageDisposalRepairRouteImport } from './routes/lp/garbage-disposal-repair'
+import { Route as LpFurnaceRepairRouteImport } from './routes/lp/furnace-repair'
 import { Route as LpDishwasherRepairRouteImport } from './routes/lp/dishwasher-repair'
 
 const ThankYouRoute = ThankYouRouteImport.update({
@@ -138,6 +139,11 @@ const LpGarbageDisposalRepairRoute = LpGarbageDisposalRepairRouteImport.update({
   path: '/lp/garbage-disposal-repair',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LpFurnaceRepairRoute = LpFurnaceRepairRouteImport.update({
+  id: '/lp/furnace-repair',
+  path: '/lp/furnace-repair',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LpDishwasherRepairRoute = LpDishwasherRepairRouteImport.update({
   id: '/lp/dishwasher-repair',
   path: '/lp/dishwasher-repair',
@@ -158,6 +164,7 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/thank-you': typeof ThankYouRoute
   '/lp/dishwasher-repair': typeof LpDishwasherRepairRoute
+  '/lp/furnace-repair': typeof LpFurnaceRepairRoute
   '/lp/garbage-disposal-repair': typeof LpGarbageDisposalRepairRoute
   '/lp/ice-maker-repair': typeof LpIceMakerRepairRoute
   '/lp/oven-repair': typeof LpOvenRepairRoute
@@ -182,6 +189,7 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/thank-you': typeof ThankYouRoute
   '/lp/dishwasher-repair': typeof LpDishwasherRepairRoute
+  '/lp/furnace-repair': typeof LpFurnaceRepairRoute
   '/lp/garbage-disposal-repair': typeof LpGarbageDisposalRepairRoute
   '/lp/ice-maker-repair': typeof LpIceMakerRepairRoute
   '/lp/oven-repair': typeof LpOvenRepairRoute
@@ -207,6 +215,7 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/thank-you': typeof ThankYouRoute
   '/lp/dishwasher-repair': typeof LpDishwasherRepairRoute
+  '/lp/furnace-repair': typeof LpFurnaceRepairRoute
   '/lp/garbage-disposal-repair': typeof LpGarbageDisposalRepairRoute
   '/lp/ice-maker-repair': typeof LpIceMakerRepairRoute
   '/lp/oven-repair': typeof LpOvenRepairRoute
@@ -233,6 +242,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/thank-you'
     | '/lp/dishwasher-repair'
+    | '/lp/furnace-repair'
     | '/lp/garbage-disposal-repair'
     | '/lp/ice-maker-repair'
     | '/lp/oven-repair'
@@ -257,6 +267,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/thank-you'
     | '/lp/dishwasher-repair'
+    | '/lp/furnace-repair'
     | '/lp/garbage-disposal-repair'
     | '/lp/ice-maker-repair'
     | '/lp/oven-repair'
@@ -281,6 +292,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/thank-you'
     | '/lp/dishwasher-repair'
+    | '/lp/furnace-repair'
     | '/lp/garbage-disposal-repair'
     | '/lp/ice-maker-repair'
     | '/lp/oven-repair'
@@ -306,6 +318,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   ThankYouRoute: typeof ThankYouRoute
   LpDishwasherRepairRoute: typeof LpDishwasherRepairRoute
+  LpFurnaceRepairRoute: typeof LpFurnaceRepairRoute
   LpGarbageDisposalRepairRoute: typeof LpGarbageDisposalRepairRoute
   LpIceMakerRepairRoute: typeof LpIceMakerRepairRoute
   LpOvenRepairRoute: typeof LpOvenRepairRoute
@@ -466,6 +479,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LpGarbageDisposalRepairRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/lp/furnace-repair': {
+      id: '/lp/furnace-repair'
+      path: '/lp/furnace-repair'
+      fullPath: '/lp/furnace-repair'
+      preLoaderRoute: typeof LpFurnaceRepairRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/lp/dishwasher-repair': {
       id: '/lp/dishwasher-repair'
       path: '/lp/dishwasher-repair'
@@ -490,6 +510,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   ThankYouRoute: ThankYouRoute,
   LpDishwasherRepairRoute: LpDishwasherRepairRoute,
+  LpFurnaceRepairRoute: LpFurnaceRepairRoute,
   LpGarbageDisposalRepairRoute: LpGarbageDisposalRepairRoute,
   LpIceMakerRepairRoute: LpIceMakerRepairRoute,
   LpOvenRepairRoute: LpOvenRepairRoute,
